@@ -10,10 +10,6 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=OctavioFloG&locale=es&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
 </div>
   -->
-<div align="center">
-
-![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7)
-</div>
 
 ###
 <div align="center">
@@ -26,7 +22,7 @@
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=21rzfke6tfjknvt7rb6vqllqq&count=7&unique=false&width=660" alt="Spotify recently played"  />
   </a>
   -->
-  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7&count=7&unique=false&width=660)
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7)
 </div>
 
 ###
