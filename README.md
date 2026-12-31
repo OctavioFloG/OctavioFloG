@@ -11,7 +11,8 @@
 </div>
   -->
 <div align="center">
-  ![Pranesh's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=OctavioFloG&show_icons=true&theme=transparent)
+  
+  [![Pranesh's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=OctavioFloG&show_icons=true&theme=transparent)](https://github.com/pranesh-2005/github-readme-stats-fast)
 </div>
 
 ###
@@ -20,11 +21,7 @@
 </div>
 
 <div align="center">
-  <!--
-  <a href="https://open.spotify.com/user/yaehchr5zhfwkewpbgpxbxdd7">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=21rzfke6tfjknvt7rb6vqllqq&count=7&unique=false&width=660" alt="Spotify recently played"  />
-  </a>
-  -->
+
   ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7)
 </div>
 
