@@ -12,8 +12,7 @@
   -->
 <div align="center">
 
-![Pranesh's GitHub stats-Dark](https://github-readme-stats-fast.vercel.app/api?username=OctavioFloG&show_icons=true&theme=transparent)
-
+![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7)
 </div>
 
 ###
