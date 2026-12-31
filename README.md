@@ -22,7 +22,7 @@
 
 <div align="center">
 
-  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7)
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7&count=10&width=650)
 </div>
 
 ###
