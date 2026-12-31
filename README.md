@@ -27,8 +27,7 @@
     <img src="https://spotify-recently-played-readme.vercel.app/api?user=21rzfke6tfjknvt7rb6vqllqq&count=7&unique=false&width=660" alt="Spotify recently played"  />
   </a>
   -->
-
-  ![Alt text](https://spotify-recently-played-readme.vercel.app/api?user=21rzfke6tfjknvt7rb6vqllqq&count=7&unique=false&width=660)
+  ![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=yaehchr5zhfwkewpbgpxbxdd7&count=7&unique=false&width=660)
 </div>
 
 ###
